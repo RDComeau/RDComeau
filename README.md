@@ -12,9 +12,9 @@ On the Platform Engineering team at Plante Moran I own release engineering for i
 
 Selected work:
 
-- Designed a tag-based deployment standard on GitHub Actions that replaced a legacy environment-branch model, cutting average deployment time from over 2 hours to under 30 minutes. Adopted as the organization-wide standard.
-- Migrated roughly 60 repositories onto that standard using scripted analysis and a GitHub Copilot fleet rollout: about 120 minutes of review versus an estimated 120 hours of hand work.
-- Built PowerShell automation that reduced a recurring reporting task from upwards of 45 hours to under a minute.
+- Every environment had its own branch, so shipping meant merging from one to the next. I designed a tag-based deployment standard on GitHub Actions to replace that. With the merging gone, an average deployment went from over 2 hours to under 30 minutes. Adopted as the organization-wide standard.
+- A standard only helps the repositories that use it, so I moved roughly 60 of them over. Scripts worked out what each one needed, a GitHub Copilot fleet rollout made the changes, and an engineer reviewed every repository.
+- A recurring report took upwards of 45 hours to put together by hand. I wrote PowerShell automation that produces it in under a minute.
 
 ### Tag-based deployment standard
 
